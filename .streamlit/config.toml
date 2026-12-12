@@ -1,0 +1,11 @@
+# Colours and font for the app (Streamlit reads this file automatically)
+[theme]
+base = "light"
+primaryColor = "#e4572e"              # buttons, sliders, selected tab
+backgroundColor = "#ffffff"           # page
+secondaryBackgroundColor = "#f3f5fa"  # sidebar and input boxes
+textColor = "#1f2937"
+font = "sans serif"
+
+[browser]
+gatherUsageStats = false
