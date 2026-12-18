@@ -5,12 +5,12 @@ plus an interactive Streamlit GUI (v2.0).
 
 > This is a statistical analysis project, not a diagnostic or prediction tool. Statistical associations do not establish causation.
 
-## Team
-| Member | Main contribution |
-|---|---|
-| _Name 1_ | _e.g. dataset exploration & descriptive statistics_ |
-| _Name 2_ | _e.g. probability & inferential statistics_ |
-| _Name 3_ | _e.g. GUI app & report_ |
+## Team Members:
+
+1-Amad Shekha
+2-Dana gailan 
+3-Zain Al-abdeen Muhammad
+4-Raiko Ahmad
 
 ## Dataset
 - **Real data (used for the statistical analysis):** [Lung Cancer — Kaggle (mysarahmadbhat)](https://www.kaggle.com/datasets/mysarahmadbhat/lung-cancer)
